@@ -1,0 +1,1 @@
+{"id": "TTV.pl", "name": "TTV", "alt_names": ["UTV"], "country": "PL", "categories": [], "website": "http://ttv.pl/", "network": null, "logo": "https://i.imgur.com/MrWB4Gc.png", "sources": [{"url": "http://91.226.96.110:5555/TTV/index.m3u8", "quality": "720p", "title": "TTV", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}

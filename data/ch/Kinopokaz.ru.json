@@ -1,0 +1,1 @@
+{"id": "Kinopokaz.ru", "name": "Kinopokaz", "alt_names": ["Кинопоказ"], "country": "RU", "categories": ["movies"], "website": "http://www.kinopokaz.tv/", "network": null, "logo": "https://i.imgur.com/nNjMyAq.png", "sources": [{"url": "http://31.148.48.15/Kinopokaz/index.m3u8", "quality": "576p", "title": "Кинопоказ", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}
