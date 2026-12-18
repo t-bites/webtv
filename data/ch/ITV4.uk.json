@@ -1,0 +1,1 @@
+{"id": "ITV4.uk", "name": "ITV4", "alt_names": [], "country": "UK", "categories": ["general"], "website": "https://www.itv.com/hub/itv4", "network": "ITV", "logo": "https://i.imgur.com/DYI4IA2.png", "sources": [{"url": "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8", "quality": "720p", "title": "ITV4", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}

@@ -1,0 +1,1 @@
+{"id": "OBBTV.tr", "name": "OBB TV", "alt_names": [], "country": "TR", "categories": [], "website": "https://obbtv.com/", "network": null, "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png", "sources": [{"url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8", "quality": "480p", "title": "OBB TV", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}
