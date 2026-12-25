@@ -1,0 +1,966 @@
+{
+ "generated_at": "2026-12-26 04:30",
+ "total_channels": 10442,
+ "total_streams": 16382,
+ "multi_source": 2617,
+ "countries": {
+  "AD": {
+   "code": "AD",
+   "name": "Andorra",
+   "count": 1
+  },
+  "AE": {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "count": 68
+  },
+  "AF": {
+   "code": "AF",
+   "name": "Afghanistan",
+   "count": 16
+  },
+  "AG": {
+   "code": "AG",
+   "name": "Antigua and Barbuda",
+   "count": 1
+  },
+  "AL": {
+   "code": "AL",
+   "name": "Albania",
+   "count": 24
+  },
+  "AM": {
+   "code": "AM",
+   "name": "Armenia",
+   "count": 4
+  },
+  "AO": {
+   "code": "AO",
+   "name": "Angola",
+   "count": 3
+  },
+  "AR": {
+   "code": "AR",
+   "name": "Argentina",
+   "count": 184
+  },
+  "AT": {
+   "code": "AT",
+   "name": "Austria",
+   "count": 31
+  },
+  "AU": {
+   "code": "AU",
+   "name": "Australia",
+   "count": 43
+  },
+  "AW": {
+   "code": "AW",
+   "name": "Aruba",
+   "count": 11
+  },
+  "AZ": {
+   "code": "AZ",
+   "name": "Azerbaijan",
+   "count": 21
+  },
+  "BA": {
+   "code": "BA",
+   "name": "Bosnia and Herzegovina",
+   "count": 16
+  },
+  "BB": {
+   "code": "BB",
+   "name": "Barbados",
+   "count": 1
+  },
+  "BD": {
+   "code": "BD",
+   "name": "Bangladesh",
+   "count": 27
+  },
+  "BE": {
+   "code": "BE",
+   "name": "Belgium",
+   "count": 35
+  },
+  "BF": {
+   "code": "BF",
+   "name": "Burkina Faso",
+   "count": 6
+  },
+  "BG": {
+   "code": "BG",
+   "name": "Bulgaria",
+   "count": 76
+  },
+  "BH": {
+   "code": "BH",
+   "name": "Bahrain",
+   "count": 5
+  },
+  "BI": {
+   "code": "BI",
+   "name": "Burundi",
+   "count": 3
+  },
+  "BJ": {
+   "code": "BJ",
+   "name": "Benin",
+   "count": 12
+  },
+  "BN": {
+   "code": "BN",
+   "name": "Brunei",
+   "count": 2
+  },
+  "BO": {
+   "code": "BO",
+   "name": "Bolivia",
+   "count": 82
+  },
+  "BQ": {
+   "code": "BQ",
+   "name": "Bonaire",
+   "count": 5
+  },
+  "BR": {
+   "code": "BR",
+   "name": "Brazil",
+   "count": 234
+  },
+  "BS": {
+   "code": "BS",
+   "name": "Bahamas",
+   "count": 4
+  },
+  "BY": {
+   "code": "BY",
+   "name": "Belarus",
+   "count": 15
+  },
+  "BZ": {
+   "code": "BZ",
+   "name": "Belize",
+   "count": 2
+  },
+  "CA": {
+   "code": "CA",
+   "name": "Canada",
+   "count": 129
+  },
+  "CD": {
+   "code": "CD",
+   "name": "Democratic Republic of the Congo",
+   "count": 18
+  },
+  "CG": {
+   "code": "CG",
+   "name": "Republic of the Congo",
+   "count": 5
+  },
+  "CH": {
+   "code": "CH",
+   "name": "Switzerland",
+   "count": 33
+  },
+  "CI": {
+   "code": "CI",
+   "name": "Ivory Coast",
+   "count": 18
+  },
+  "CL": {
+   "code": "CL",
+   "name": "Chile",
+   "count": 201
+  },
+  "CM": {
+   "code": "CM",
+   "name": "Cameroon",
+   "count": 19
+  },
+  "CN": {
+   "code": "CN",
+   "name": "China",
+   "count": 173
+  },
+  "CO": {
+   "code": "CO",
+   "name": "Colombia",
+   "count": 132
+  },
+  "CR": {
+   "code": "CR",
+   "name": "Costa Rica",
+   "count": 66
+  },
+  "CU": {
+   "code": "CU",
+   "name": "Cuba",
+   "count": 4
+  },
+  "CV": {
+   "code": "CV",
+   "name": "Cape Verde",
+   "count": 1
+  },
+  "CW": {
+   "code": "CW",
+   "name": "Curacao",
+   "count": 5
+  },
+  "CY": {
+   "code": "CY",
+   "name": "Cyprus",
+   "count": 17
+  },
+  "CZ": {
+   "code": "CZ",
+   "name": "Czech Republic",
+   "count": 83
+  },
+  "DE": {
+   "code": "DE",
+   "name": "Germany",
+   "count": 355
+  },
+  "DK": {
+   "code": "DK",
+   "name": "Denmark",
+   "count": 11
+  },
+  "DO": {
+   "code": "DO",
+   "name": "Dominican Republic",
+   "count": 235
+  },
+  "DZ": {
+   "code": "DZ",
+   "name": "Algeria",
+   "count": 16
+  },
+  "EC": {
+   "code": "EC",
+   "name": "Ecuador",
+   "count": 81
+  },
+  "EE": {
+   "code": "EE",
+   "name": "Estonia",
+   "count": 22
+  },
+  "EG": {
+   "code": "EG",
+   "name": "Egypt",
+   "count": 31
+  },
+  "EH": {
+   "code": "EH",
+   "name": "Western Sahara",
+   "count": 1
+  },
+  "ER": {
+   "code": "ER",
+   "name": "Eritrea",
+   "count": 1
+  },
+  "ES": {
+   "code": "ES",
+   "name": "Spain",
+   "count": 276
+  },
+  "ET": {
+   "code": "ET",
+   "name": "Ethiopia",
+   "count": 3
+  },
+  "FI": {
+   "code": "FI",
+   "name": "Finland",
+   "count": 23
+  },
+  "FR": {
+   "code": "FR",
+   "name": "France",
+   "count": 221
+  },
+  "GE": {
+   "code": "GE",
+   "name": "Georgia",
+   "count": 15
+  },
+  "GF": {
+   "code": "GF",
+   "name": "French Guiana",
+   "count": 1
+  },
+  "GH": {
+   "code": "GH",
+   "name": "Ghana",
+   "count": 12
+  },
+  "GM": {
+   "code": "GM",
+   "name": "Gambia",
+   "count": 1
+  },
+  "GN": {
+   "code": "GN",
+   "name": "Guinea",
+   "count": 9
+  },
+  "GP": {
+   "code": "GP",
+   "name": "Guadeloupe",
+   "count": 5
+  },
+  "GQ": {
+   "code": "GQ",
+   "name": "Equatorial Guinea",
+   "count": 3
+  },
+  "GR": {
+   "code": "GR",
+   "name": "Greece",
+   "count": 74
+  },
+  "GT": {
+   "code": "GT",
+   "name": "Guatemala",
+   "count": 64
+  },
+  "GU": {
+   "code": "GU",
+   "name": "Guam",
+   "count": 2
+  },
+  "GY": {
+   "code": "GY",
+   "name": "Guyana",
+   "count": 4
+  },
+  "HK": {
+   "code": "HK",
+   "name": "Hong Kong",
+   "count": 26
+  },
+  "HN": {
+   "code": "HN",
+   "name": "Honduras",
+   "count": 84
+  },
+  "HR": {
+   "code": "HR",
+   "name": "Croatia",
+   "count": 24
+  },
+  "HT": {
+   "code": "HT",
+   "name": "Haiti",
+   "count": 13
+  },
+  "HU": {
+   "code": "HU",
+   "name": "Hungary",
+   "count": 149
+  },
+  "ID": {
+   "code": "ID",
+   "name": "Indonesia",
+   "count": 130
+  },
+  "IE": {
+   "code": "IE",
+   "name": "Ireland",
+   "count": 15
+  },
+  "IL": {
+   "code": "IL",
+   "name": "Israel",
+   "count": 74
+  },
+  "IN": {
+   "code": "IN",
+   "name": "India",
+   "count": 784
+  },
+  "IQ": {
+   "code": "IQ",
+   "name": "Iraq",
+   "count": 58
+  },
+  "IR": {
+   "code": "IR",
+   "name": "Iran",
+   "count": 117
+  },
+  "IS": {
+   "code": "IS",
+   "name": "Iceland",
+   "count": 4
+  },
+  "IT": {
+   "code": "IT",
+   "name": "Italy",
+   "count": 310
+  },
+  "JM": {
+   "code": "JM",
+   "name": "Jamaica",
+   "count": 8
+  },
+  "JO": {
+   "code": "JO",
+   "name": "Jordan",
+   "count": 19
+  },
+  "JP": {
+   "code": "JP",
+   "name": "Japan",
+   "count": 18
+  },
+  "KE": {
+   "code": "KE",
+   "name": "Kenya",
+   "count": 37
+  },
+  "KG": {
+   "code": "KG",
+   "name": "Kyrgyzstan",
+   "count": 15
+  },
+  "KH": {
+   "code": "KH",
+   "name": "Cambodia",
+   "count": 25
+  },
+  "KN": {
+   "code": "KN",
+   "name": "Saint Kitts and Nevis",
+   "count": 3
+  },
+  "KP": {
+   "code": "KP",
+   "name": "North Korea",
+   "count": 3
+  },
+  "KR": {
+   "code": "KR",
+   "name": "South Korea",
+   "count": 72
+  },
+  "KW": {
+   "code": "KW",
+   "name": "Kuwait",
+   "count": 14
+  },
+  "KZ": {
+   "code": "KZ",
+   "name": "Kazakhstan",
+   "count": 17
+  },
+  "LA": {
+   "code": "LA",
+   "name": "Laos",
+   "count": 8
+  },
+  "LB": {
+   "code": "LB",
+   "name": "Lebanon",
+   "count": 30
+  },
+  "LC": {
+   "code": "LC",
+   "name": "Saint Lucia",
+   "count": 2
+  },
+  "LK": {
+   "code": "LK",
+   "name": "Sri Lanka",
+   "count": 19
+  },
+  "LT": {
+   "code": "LT",
+   "name": "Lithuania",
+   "count": 13
+  },
+  "LU": {
+   "code": "LU",
+   "name": "Luxembourg",
+   "count": 12
+  },
+  "LV": {
+   "code": "LV",
+   "name": "Latvia",
+   "count": 11
+  },
+  "LY": {
+   "code": "LY",
+   "name": "Libya",
+   "count": 4
+  },
+  "MA": {
+   "code": "MA",
+   "name": "Morocco",
+   "count": 14
+  },
+  "MC": {
+   "code": "MC",
+   "name": "Monaco",
+   "count": 3
+  },
+  "MD": {
+   "code": "MD",
+   "name": "Moldova",
+   "count": 22
+  },
+  "ME": {
+   "code": "ME",
+   "name": "Montenegro",
+   "count": 7
+  },
+  "MK": {
+   "code": "MK",
+   "name": "North Macedonia",
+   "count": 29
+  },
+  "ML": {
+   "code": "ML",
+   "name": "Mali",
+   "count": 4
+  },
+  "MM": {
+   "code": "MM",
+   "name": "Myanmar",
+   "count": 19
+  },
+  "MN": {
+   "code": "MN",
+   "name": "Mongolia",
+   "count": 37
+  },
+  "MO": {
+   "code": "MO",
+   "name": "Macao",
+   "count": 6
+  },
+  "MQ": {
+   "code": "MQ",
+   "name": "Martinique",
+   "count": 6
+  },
+  "MR": {
+   "code": "MR",
+   "name": "Mauritania",
+   "count": 1
+  },
+  "MT": {
+   "code": "MT",
+   "name": "Malta",
+   "count": 7
+  },
+  "MV": {
+   "code": "MV",
+   "name": "Maldives",
+   "count": 10
+  },
+  "MW": {
+   "code": "MW",
+   "name": "Malawi",
+   "count": 1
+  },
+  "MX": {
+   "code": "MX",
+   "name": "Mexico",
+   "count": 174
+  },
+  "MY": {
+   "code": "MY",
+   "name": "Malaysia",
+   "count": 7
+  },
+  "MZ": {
+   "code": "MZ",
+   "name": "Mozambique",
+   "count": 8
+  },
+  "NA": {
+   "code": "NA",
+   "name": "Namibia",
+   "count": 2
+  },
+  "NC": {
+   "code": "NC",
+   "name": "New Caledonia",
+   "count": 1
+  },
+  "NE": {
+   "code": "NE",
+   "name": "Niger",
+   "count": 4
+  },
+  "NG": {
+   "code": "NG",
+   "name": "Nigeria",
+   "count": 58
+  },
+  "NI": {
+   "code": "NI",
+   "name": "Nicaragua",
+   "count": 20
+  },
+  "NL": {
+   "code": "NL",
+   "name": "Netherlands",
+   "count": 166
+  },
+  "NO": {
+   "code": "NO",
+   "name": "Norway",
+   "count": 13
+  },
+  "NP": {
+   "code": "NP",
+   "name": "Nepal",
+   "count": 9
+  },
+  "NZ": {
+   "code": "NZ",
+   "name": "New Zealand",
+   "count": 11
+  },
+  "OM": {
+   "code": "OM",
+   "name": "Oman",
+   "count": 5
+  },
+  "PA": {
+   "code": "PA",
+   "name": "Panama",
+   "count": 23
+  },
+  "PE": {
+   "code": "PE",
+   "name": "Peru",
+   "count": 179
+  },
+  "PG": {
+   "code": "PG",
+   "name": "Papua New Guinea",
+   "count": 1
+  },
+  "PH": {
+   "code": "PH",
+   "name": "Philippines",
+   "count": 15
+  },
+  "PK": {
+   "code": "PK",
+   "name": "Pakistan",
+   "count": 92
+  },
+  "PL": {
+   "code": "PL",
+   "name": "Poland",
+   "count": 120
+  },
+  "PR": {
+   "code": "PR",
+   "name": "Puerto Rico",
+   "count": 26
+  },
+  "PS": {
+   "code": "PS",
+   "name": "Palestine",
+   "count": 21
+  },
+  "PT": {
+   "code": "PT",
+   "name": "Portugal",
+   "count": 57
+  },
+  "PY": {
+   "code": "PY",
+   "name": "Paraguay",
+   "count": 68
+  },
+  "QA": {
+   "code": "QA",
+   "name": "Qatar",
+   "count": 62
+  },
+  "RO": {
+   "code": "RO",
+   "name": "Romania",
+   "count": 204
+  },
+  "RS": {
+   "code": "RS",
+   "name": "Serbia",
+   "count": 35
+  },
+  "RU": {
+   "code": "RU",
+   "name": "Russia",
+   "count": 416
+  },
+  "RW": {
+   "code": "RW",
+   "name": "Rwanda",
+   "count": 7
+  },
+  "SA": {
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "count": 62
+  },
+  "SD": {
+   "code": "SD",
+   "name": "Sudan",
+   "count": 5
+  },
+  "SE": {
+   "code": "SE",
+   "name": "Sweden",
+   "count": 175
+  },
+  "SG": {
+   "code": "SG",
+   "name": "Singapore",
+   "count": 23
+  },
+  "SI": {
+   "code": "SI",
+   "name": "Slovenia",
+   "count": 11
+  },
+  "SK": {
+   "code": "SK",
+   "name": "Slovakia",
+   "count": 62
+  },
+  "SL": {
+   "code": "SL",
+   "name": "Sierra Leone",
+   "count": 1
+  },
+  "SM": {
+   "code": "SM",
+   "name": "San Marino",
+   "count": 2
+  },
+  "SN": {
+   "code": "SN",
+   "name": "Senegal",
+   "count": 15
+  },
+  "SO": {
+   "code": "SO",
+   "name": "Somalia",
+   "count": 8
+  },
+  "SR": {
+   "code": "SR",
+   "name": "Suriname",
+   "count": 2
+  },
+  "SS": {
+   "code": "SS",
+   "name": "South Sudan",
+   "count": 1
+  },
+  "SV": {
+   "code": "SV",
+   "name": "El Salvador",
+   "count": 33
+  },
+  "SX": {
+   "code": "SX",
+   "name": "Sint Maarten",
+   "count": 6
+  },
+  "SY": {
+   "code": "SY",
+   "name": "Syria",
+   "count": 11
+  },
+  "TD": {
+   "code": "TD",
+   "name": "Chad",
+   "count": 1
+  },
+  "TG": {
+   "code": "TG",
+   "name": "Togo",
+   "count": 11
+  },
+  "TH": {
+   "code": "TH",
+   "name": "Thailand",
+   "count": 68
+  },
+  "TJ": {
+   "code": "TJ",
+   "name": "Tajikistan",
+   "count": 14
+  },
+  "TM": {
+   "code": "TM",
+   "name": "Turkmenistan",
+   "count": 8
+  },
+  "TN": {
+   "code": "TN",
+   "name": "Tunisia",
+   "count": 9
+  },
+  "TR": {
+   "code": "TR",
+   "name": "Turkiye",
+   "count": 166
+  },
+  "TT": {
+   "code": "TT",
+   "name": "Trinidad and Tobago",
+   "count": 8
+  },
+  "TW": {
+   "code": "TW",
+   "name": "Taiwan",
+   "count": 36
+  },
+  "TZ": {
+   "code": "TZ",
+   "name": "Tanzania",
+   "count": 7
+  },
+  "UA": {
+   "code": "UA",
+   "name": "Ukraine",
+   "count": 135
+  },
+  "UG": {
+   "code": "UG",
+   "name": "Uganda",
+   "count": 27
+  },
+  "UK": {
+   "code": "UK",
+   "name": "United Kingdom",
+   "count": 195
+  },
+  "US": {
+   "code": "US",
+   "name": "United States",
+   "count": 1695
+  },
+  "UY": {
+   "code": "UY",
+   "name": "Uruguay",
+   "count": 12
+  },
+  "UZ": {
+   "code": "UZ",
+   "name": "Uzbekistan",
+   "count": 8
+  },
+  "VA": {
+   "code": "VA",
+   "name": "Vatican City",
+   "count": 1
+  },
+  "VC": {
+   "code": "VC",
+   "name": "Saint Vincent and the Grenadines",
+   "count": 1
+  },
+  "VE": {
+   "code": "VE",
+   "name": "Venezuela",
+   "count": 81
+  },
+  "VG": {
+   "code": "VG",
+   "name": "British Virgin Islands",
+   "count": 2
+  },
+  "VN": {
+   "code": "VN",
+   "name": "Vietnam",
+   "count": 102
+  },
+  "WS": {
+   "code": "WS",
+   "name": "Samoa",
+   "count": 1
+  },
+  "XK": {
+   "code": "XK",
+   "name": "Kosovo",
+   "count": 13
+  },
+  "YE": {
+   "code": "YE",
+   "name": "Yemen",
+   "count": 8
+  },
+  "ZA": {
+   "code": "ZA",
+   "name": "South Africa",
+   "count": 25
+  },
+  "ZW": {
+   "code": "ZW",
+   "name": "Zimbabwe",
+   "count": 1
+  }
+ },
+ "categories": {
+  "animation": 135,
+  "auto": 30,
+  "business": 70,
+  "classic": 81,
+  "comedy": 144,
+  "cooking": 56,
+  "culture": 194,
+  "documentary": 201,
+  "education": 192,
+  "entertainment": 844,
+  "family": 51,
+  "general": 2604,
+  "interactive": 2,
+  "kids": 393,
+  "legislative": 174,
+  "lifestyle": 156,
+  "movies": 658,
+  "music": 752,
+  "news": 1036,
+  "outdoor": 63,
+  "public": 42,
+  "relax": 13,
+  "religious": 787,
+  "science": 22,
+  "series": 386,
+  "shop": 76,
+  "sports": 476,
+  "travel": 62,
+  "weather": 16
+ },
+ "data_sources": [
+  {
+   "name": "iptv-org/api",
+   "url": "https://github.com/iptv-org/api",
+   "type": "频道元数据/流地址/EPG索引"
+  },
+  {
+   "name": "iptv-org/iptv",
+   "url": "https://github.com/iptv-org/iptv",
+   "type": "播放列表(多源流地址)"
+  },
+  {
+   "name": "iptv-org/epg",
+   "url": "https://github.com/iptv-org/epg",
+   "type": "节目单"
+  }
+ ]
+}

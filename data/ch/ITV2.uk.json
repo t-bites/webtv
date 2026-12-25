@@ -1,0 +1,1 @@
+{"id": "ITV2.uk", "name": "ITV2", "alt_names": [], "country": "UK", "categories": ["general"], "website": "https://www.itv.com/hub/itv2", "network": "ITV", "logo": "https://i.imgur.com/2BpUK0W.png", "sources": [{"url": "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8", "quality": "1080p", "title": "ITV2", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}
