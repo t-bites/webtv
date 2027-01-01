@@ -1,0 +1,1 @@
+{"id": "BIPTV.fr", "name": "BIP TV", "alt_names": [], "country": "FR", "categories": [], "website": null, "network": null, "logo": "https://i.imgur.com/YQjm4U5.png", "sources": [{"url": "https://hls-biptv.archistream.live/hls/master.m3u8", "quality": "720p", "title": "Bip TV", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}

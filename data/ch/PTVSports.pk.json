@@ -1,0 +1,1 @@
+{"id": "PTVSports.pk", "name": "PTV Sports", "alt_names": [], "country": "PK", "categories": ["sports"], "website": null, "network": "PTV Sports Network", "logo": "https://i.imgur.com/CPm6GHA.png", "sources": [{"url": "https://live.msnetworks.net/ptv-sports/master.m3u8", "quality": "720p", "title": "PTV Sports", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}

@@ -1,0 +1,1 @@
+{"id": "ConexionTV.ve", "name": "Conexion TV", "alt_names": [], "country": "VE", "categories": [], "website": null, "network": null, "logo": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png", "sources": [{"url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8", "quality": "1080p", "title": "Conexion TV", "ua": "", "referrer": "", "origin": "iptv-org/iptv"}]}
